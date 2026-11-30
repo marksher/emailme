@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Email This Page — Options</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+                background-color: #f5f5f5;
+            }
+            h1 {
+                color: #333;
+            }
+            .container {
+                max-width: 400px;
+                margin: 0 auto;
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 5px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            }
+            label {
+                display: block;
+                margin-bottom: 10px;
+                color: #555;
+            }
+            .hint {
+                color: #777;
+                font-size: 13px;
+                margin-bottom: 15px;
+            }
+            input[type="email"] {
+                width: 100%;
+                padding: 10px;
+                font-size: 16px;
+                border-radius: 3px;
+                border: 1px solid #ccc;
+                box-sizing: border-box;
+                margin-bottom: 20px;
+            }
+            button {
+                background-color: #4285f4;
+                color: #fff;
+                border: none;
+                padding: 10px 20px;
+                font-size: 16px;
+                border-radius: 3px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #3367d6;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Email This Page</h1>
+            <p class="hint">
+                Click the toolbar icon to quick-share the page — a compose
+                window opens with the title and link ready to send. Leave
+                this blank to fill in who it's going to each time, or save
+                an address here to always send there. Gmail, Outlook, Yahoo,
+                AOL, Proton, Zoho, Fastmail and Yandex addresses open your
+                webmail compose window; other addresses use your system mail
+                app.
+            </p>
+            <label for="emailAddress">Default recipient (optional):</label>
+            <input
+                type="email"
+                id="emailAddress"
+                name="emailAddress"
+                placeholder="Leave blank for a fresh compose window each time"
+            />
+            <button id="saveButton">Save</button>
+        </div>
+        <script src="options.js"></script>
+    </body>
+</html>

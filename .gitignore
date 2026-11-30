@@ -1,0 +1,7 @@
+.env
+keys/
+__pycache__/
+deploy/venv/
+.DS_Store
+*.zip
+logs/
