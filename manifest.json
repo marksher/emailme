@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Email This Page",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Share the current page by email — opens your webmail compose window (Gmail, Outlook, Yahoo & more) with the title and link.",
   "icons": {
     "16": "icons/icon-16.png",
