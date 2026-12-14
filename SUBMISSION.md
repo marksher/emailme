@@ -42,14 +42,15 @@ page or system mail handler.
 
 - **activeTab** — read the title and URL of the page the user is sharing, at
   the moment they click the toolbar icon. No background access to browsing.
-- **storage** — save the user's destination email address (Chrome sync
-  storage) so it doesn't need re-entering.
+- **storage** — save the user's Options settings (destination email
+  address, mail service, Google account number, subject/message templates)
+  in Chrome sync storage so they don't need re-entering.
 
 No host permissions, no content scripts, no remote code.
 
 ## Data-use disclosure (privacy tab)
 
-- Collects: the email address the user types into Options. Stored only in
+- Collects: the email address and settings the user enters in Options. Stored only in
   `chrome.storage.sync` (the user's own Chrome profile sync). Never
   transmitted to the developer or any third party.
 - Page title/URL are placed into a compose URL opened in the user's own
